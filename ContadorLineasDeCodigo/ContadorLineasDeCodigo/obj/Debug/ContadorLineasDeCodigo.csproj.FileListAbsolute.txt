@@ -1,0 +1,7 @@
+C:\Users\HUAWEI\source\repos\ContadorLineasDeCodigo\ContadorLineasDeCodigo\bin\Debug\ContadorLineasDeCodigo.exe.config
+C:\Users\HUAWEI\source\repos\ContadorLineasDeCodigo\ContadorLineasDeCodigo\bin\Debug\ContadorLineasDeCodigo.exe
+C:\Users\HUAWEI\source\repos\ContadorLineasDeCodigo\ContadorLineasDeCodigo\bin\Debug\ContadorLineasDeCodigo.pdb
+C:\Users\HUAWEI\source\repos\ContadorLineasDeCodigo\ContadorLineasDeCodigo\obj\Debug\ContadorLineasDeCodigo.csproj.AssemblyReference.cache
+C:\Users\HUAWEI\source\repos\ContadorLineasDeCodigo\ContadorLineasDeCodigo\obj\Debug\ContadorLineasDeCodigo.csproj.CoreCompileInputs.cache
+C:\Users\HUAWEI\source\repos\ContadorLineasDeCodigo\ContadorLineasDeCodigo\obj\Debug\ContadorLineasDeCodigo.exe
+C:\Users\HUAWEI\source\repos\ContadorLineasDeCodigo\ContadorLineasDeCodigo\obj\Debug\ContadorLineasDeCodigo.pdb
